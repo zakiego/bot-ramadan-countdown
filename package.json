@@ -13,6 +13,6 @@
 	},
 	"dependencies": {
 		"twitter-api-v2": "^1.16.0",
-		"zod": "^3.22.4"
+		"zod": "^4.6.7"
 	}
 }
